@@ -149,7 +149,7 @@ Post Params:
 
 ```
 
-Der erste Key in den JSON-Daten definiert welche GraphQL Mutation angesteuert werden soll. 
+Der erste Key in den JSON-Daten definiert welche [GraphQL Mutation](https://github.com/ikuseiGmbH/smart-village-app/wiki/Api) angesteuert werden soll. 
 
 ```
 {
