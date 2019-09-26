@@ -150,12 +150,14 @@ Post Params:
 ```
 
 Der erste Key in den JSON-Daten definiert welche GraphQL Mutation angesteuert werden soll. 
+
 ```
 {
   "events": [
     {...}
   ]
 }
+```
 
 Möglich sind folgende Keys welche dann auf die Mutation verweist:
 * `events` => `createEventRecord`
