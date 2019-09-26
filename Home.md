@@ -1,1 +1,1 @@
-Welcome to the smart-village-app-converter-json2graphql wiki!
+Muster JSON-API die zu GraphQL umgewandelt wird
