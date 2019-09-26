@@ -2,8 +2,14 @@ Muster JSON-API die zu GraphQL umgewandelt wird.
 
 Die Struktur und die möglichen Elemente orientiert sich am GraphQL Schema. Alle dort verfügbaren Elemente und Attribute sind auch in der JSOn Api verfügbar.
 
+der Service für Bad-Belzig ist beispielsweise erreichbar unter dem `POST-Request`: `https://json.bad-belzig.smart-village.app/api`
+
+Neben dem JSON Payload muss der Header `Authorization` gesetzt sein mit einem gültigen OAuth2 Token.
+Dieser wird dann an den MainServer durchgereicht.
+
 Beispiel für die Erstellung eines Event:
 
+Post Params:
 ```
 {
   "events": [
